@@ -14,7 +14,7 @@ const work: {
     location: "Phoenix, AZ",
     period: "Oct 2018 – Present",
     summary:
-      "Run daily operations for a family retail business: staff scheduling, inventory, reporting and a small team.",
+      "Run daily store operations, including scheduling, inventory and reporting, and hire, lead and mentor the staff.",
   },
   {
     title: "IT Risk Consultant (IT Audit)",
@@ -25,7 +25,7 @@ const work: {
       "Tested SDLC, change management and access controls for SOX and SOC audits, and validated the accuracy of system-generated data.",
   },
   {
-    title: "IT Auditor Intern",
+    title: "IT Risk Consultant Intern (IT Audit)",
     company: "KPMG LLP",
     location: "Tempe, AZ",
     period: "Summer 2016",
