@@ -1,7 +1,13 @@
 import { Briefcase, GraduationCap, Calendar, MapPin } from "lucide-react";
 import { Separator } from "@/components/ui/separator";
 
-const work = [
+const work: {
+  title: string;
+  company: string;
+  location: string;
+  period: string;
+  summary?: string;
+}[] = [
   {
     title: "Retail Operations Manager",
     company: "GV Fashion",
@@ -9,10 +15,12 @@ const work = [
     period: "Oct 2018 – Present",
   },
   {
-    title: "IT Auditor",
+    title: "IT Risk Consultant (IT Audit)",
     company: "KPMG LLP",
     location: "Tempe, AZ",
     period: "Jun 2017 – Sep 2018",
+    summary:
+      "Tested SDLC, change management and access controls for SOX and SOC audits, and validated the accuracy of system-generated data.",
   },
   {
     title: "IT Auditor Intern",
@@ -68,6 +76,11 @@ export default function Experience() {
                       {job.location}
                     </span>
                   </div>
+                  {job.summary && (
+                    <p className="text-sm text-muted-foreground mt-2 leading-relaxed">
+                      {job.summary}
+                    </p>
+                  )}
                 </div>
                 {i < work.length - 1 && <Separator />}
               </div>

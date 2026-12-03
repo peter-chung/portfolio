@@ -18,6 +18,16 @@ const linkIcons: Record<string, React.ReactNode> = {
 
 const projects = [
   {
+    title: "FyteCenter",
+    description:
+      "UFC data platform with stats, fighter pages and win predictions. A nightly Python/Playwright pipeline loads every UFC fight into BigQuery, where 15 dbt models and 49 data tests shape it, and a model picks winners 63.5% of the time in backtesting (vs. a 54.8% baseline).",
+    stack: ["Python", "BigQuery", "dbt", "scikit-learn", "GitHub Actions", "React", "Supabase"],
+    links: [
+      { label: "Site", href: "https://fyte-center.vercel.app" },
+      { label: "GitHub", href: "https://github.com/peter-chung/fyte-center" },
+    ],
+  },
+  {
     title: "SwoleMate",
     description:
       "Workout tracking app with a shared public feed so users can view each other's sessions. Installable as a Progressive Web App for a native app experience on mobile, backed by Supabase for auth and real-time data.",
@@ -44,16 +54,6 @@ const projects = [
     links: [
       { label: "Site", href: "https://watch-dog-seven.vercel.app" },
       { label: "GitHub", href: "https://github.com/peter-chung/watch-dog" },
-    ],
-  },
-  {
-    title: "UFC Events Schedule & API",
-    description:
-      "No official public API exists for UFC event data, so I scraped and built one. Processes raw event schedules into a clean REST API with a React frontend for display.",
-    stack: ["JavaScript", "Express", "MongoDB", "React", "Next.js", "Cheerio", "Mongoose"],
-    links: [
-      { label: "Site", href: "https://fyte-center.vercel.app" },
-      { label: "GitHub", href: "https://github.com/peter-chung/fyte-center" },
     ],
   },
 ];

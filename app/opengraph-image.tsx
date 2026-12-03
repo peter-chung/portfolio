@@ -52,7 +52,7 @@ export default async function Image() {
             gap: 12,
           }}
         >
-          <span style={{ color: "#888", textTransform: "uppercase" }}>Software</span>
+          <span style={{ color: "#888", textTransform: "uppercase" }}>Software &amp; Data</span>
           <span style={{ color: "#3ecf8e", textTransform: "uppercase" }}>Engineer</span>
         </div>
         <div

@@ -31,21 +31,21 @@ const heroFont = Lilita_One({
 });
 
 export const metadata: Metadata = {
-  title: "Peter Chung | Software Engineer",
+  title: "Peter Chung | Software & Data Engineer",
   description:
-    "Software engineer building full-stack web applications. Check out my projects, experience, and get in touch.",
+    "Software and data engineer building full-stack web apps and data pipelines. Check out my projects, experience, and get in touch.",
   openGraph: {
-    title: "Peter Chung | Software Engineer",
+    title: "Peter Chung | Software & Data Engineer",
     description:
-      "Software engineer building full-stack web applications. Check out my projects, experience, and get in touch.",
+      "Software and data engineer building full-stack web apps and data pipelines. Check out my projects, experience, and get in touch.",
     type: "website",
     siteName: "Peter Chung",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Peter Chung | Software Engineer",
+    title: "Peter Chung | Software & Data Engineer",
     description:
-      "Software engineer building full-stack web applications. Check out my projects, experience, and get in touch.",
+      "Software and data engineer building full-stack web apps and data pipelines. Check out my projects, experience, and get in touch.",
   },
 };
 
