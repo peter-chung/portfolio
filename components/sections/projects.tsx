@@ -13,7 +13,7 @@ import { Button } from "@/components/ui/button";
 
 const linkIcons: Record<string, React.ReactNode> = {
   Site: <ExternalLink className="size-3" />,
-  Store: <ExternalLink className="size-3" />,
+  Install: <ExternalLink className="size-3" />,
   GitHub: <FaGithub className="size-3" />,
   Frontend: <FaGithub className="size-3" />,
   Pipeline: <FaGithub className="size-3" />,
@@ -57,7 +57,7 @@ const projects = [
       "Chrome extension for Twitch that filters and hides followed streamers by category, on the Following page and in the sidebar. Published on the Chrome Web Store, with settings synced across devices.",
     stack: ["JavaScript", "Manifest V3", "Chrome Extension API"],
     links: [
-      { label: "Store", href: "https://chromewebstore.google.com/detail/followfilter/fjlpadhpicjbnomofhhjdokfebnbbllo" },
+      { label: "Install", href: "https://chromewebstore.google.com/detail/followfilter/fjlpadhpicjbnomofhhjdokfebnbbllo" },
       { label: "GitHub", href: "https://github.com/peter-chung/FollowFilter" },
     ],
   },
@@ -95,7 +95,7 @@ export default function Projects() {
                 {project.links.map((link) => (
                   <Button
                     key={link.label}
-                    variant={link.label === "Site" || link.label === "Store" ? "default" : "outline"}
+                    variant={link.label === "Site" || link.label === "Install" ? "default" : "outline"}
                     size="sm"
                     className="w-24"
                     asChild

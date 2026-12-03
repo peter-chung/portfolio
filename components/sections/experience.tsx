@@ -29,6 +29,8 @@ const work: {
     company: "KPMG LLP",
     location: "Tempe, AZ",
     period: "Summer 2016",
+    summary:
+      "Assisted with IT general controls testing and documented client walkthroughs and meetings for audit engagements.",
   },
 ];
 
