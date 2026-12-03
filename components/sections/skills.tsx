@@ -12,22 +12,22 @@ const skills: { category: string; icon: LucideIcon; items: string[] }[] = [
   {
     category: "Frontend",
     icon: Monitor,
-    items: ["React", "Next.js", "HTML", "CSS", "Tailwind CSS"],
+    items: ["React", "Next.js", "Vite", "Tailwind CSS", "shadcn/ui", "Recharts"],
   },
   {
     category: "Backend",
     icon: Server,
-    items: ["Node.js", "Express", "FastAPI", "Cheerio", "REST API"],
+    items: ["Node.js", "Express", "FastAPI", "REST APIs"],
   },
   {
     category: "Data",
     icon: Database,
-    items: ["PostgreSQL", "MongoDB", "Mongoose", "Supabase"],
+    items: ["BigQuery", "dbt", "PostgreSQL", "Supabase", "pandas", "scikit-learn"],
   },
   {
-    category: "Tools",
+    category: "Testing & Tools",
     icon: Wrench,
-    items: ["Git", "GitHub", "Vercel", "Render", "Postman"],
+    items: ["Git", "GitHub Actions", "Playwright", "pytest", "Vitest", "Vercel"],
   },
 ];
 

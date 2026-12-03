@@ -13,6 +13,8 @@ const work: {
     company: "GV Fashion",
     location: "Phoenix, AZ",
     period: "Oct 2018 – Present",
+    summary:
+      "Run daily operations for a family retail business: staff scheduling, inventory, reporting and a small team.",
   },
   {
     title: "IT Risk Consultant (IT Audit)",
@@ -36,6 +38,7 @@ const education = [
     school: "Arizona State University",
     location: "Tempe, AZ",
     year: "May 2017",
+    gpa: "3.64",
   },
 ];
 
@@ -101,7 +104,10 @@ export default function Experience() {
             {education.map((edu, i) => (
               <div key={i} className="py-4">
                 <div className="flex items-start justify-between gap-4">
-                  <p className="font-medium text-sm">{edu.degree}</p>
+                  <p className="font-medium text-sm">
+                    {edu.degree}
+                    <span className="text-muted-foreground font-normal"> · GPA {edu.gpa}</span>
+                  </p>
                   <span className="flex items-center gap-1 text-xs text-muted-foreground shrink-0">
                     <Calendar className="size-3" />
                     {edu.year}

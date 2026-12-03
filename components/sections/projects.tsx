@@ -13,47 +13,52 @@ import { Button } from "@/components/ui/button";
 
 const linkIcons: Record<string, React.ReactNode> = {
   Site: <ExternalLink className="size-3" />,
+  Store: <ExternalLink className="size-3" />,
   GitHub: <FaGithub className="size-3" />,
+  Frontend: <FaGithub className="size-3" />,
+  Pipeline: <FaGithub className="size-3" />,
 };
 
 const projects = [
   {
     title: "FyteCenter",
     description:
-      "UFC data platform with stats, fighter pages and win predictions. A nightly Python/Playwright pipeline loads every UFC fight into BigQuery, where 15 dbt models and 49 data tests shape it, and a model picks winners 63.5% of the time in backtesting (vs. a 54.8% baseline).",
+      "UFC stats and win predictions, powered by a nightly data pipeline. Python and Playwright scrape every UFC fight into BigQuery, 15 dbt models and 49 data tests shape it, and a model picks winners 63.5% of the time in backtesting (vs. a 54.8% baseline).",
     stack: ["Python", "BigQuery", "dbt", "scikit-learn", "GitHub Actions", "React", "Supabase"],
     links: [
       { label: "Site", href: "https://fyte-center.vercel.app" },
-      { label: "GitHub", href: "https://github.com/peter-chung/fyte-center" },
+      { label: "Frontend", href: "https://github.com/peter-chung/fyte-center" },
+      { label: "Pipeline", href: "https://github.com/peter-chung/ufc-data-pipeline" },
     ],
   },
   {
     title: "SwoleMate",
     description:
-      "Workout tracking app with a shared public feed so users can view each other's sessions. Installable as a Progressive Web App for a native app experience on mobile, backed by Supabase for auth and real-time data.",
-    stack: ["TypeScript", "Next.js", "PostgreSQL", "Supabase", "React"],
+      "Workout tracker with a shared public feed where users see each other's sessions. Installs on mobile as a Progressive Web App, with Supabase handling auth and real-time data.",
+    stack: ["TypeScript", "Next.js", "React", "PostgreSQL", "Supabase"],
     links: [
       { label: "Site", href: "https://swole-mate-mu.vercel.app" },
       { label: "GitHub", href: "https://github.com/peter-chung/swole-mate" },
     ],
   },
   {
-    title: "FollowFilter",
-    description:
-      "Chrome extension for Twitch that lets users filter and hide followed streamers by category. Works across the following page and sidebar. Pending publication on the Chrome Web Store.",
-    stack: ["JavaScript", "Chrome Extension API", "Manifest V3", "HTML", "CSS"],
-    links: [
-      { label: "GitHub", href: "https://github.com/peter-chung/FollowFilter" },
-    ],
-  },
-  {
     title: "Watchdog",
     description:
-      "Web content monitor that uses CSS selectors to track specific page elements for changes. Sends email alerts when changes are detected, powered by a scheduled Python FastAPI backend and Resend for delivery.",
+      "Watches specific parts of any web page, picked with CSS selectors, and emails you when they change. A scheduled Python FastAPI backend runs the checks, with Resend for delivery.",
     stack: ["Python", "FastAPI", "TypeScript", "Next.js", "Supabase", "Resend"],
     links: [
       { label: "Site", href: "https://watch-dog-seven.vercel.app" },
       { label: "GitHub", href: "https://github.com/peter-chung/watch-dog" },
+    ],
+  },
+  {
+    title: "FollowFilter",
+    description:
+      "Chrome extension for Twitch that filters and hides followed streamers by category, on the Following page and in the sidebar. Published on the Chrome Web Store, with settings synced across devices.",
+    stack: ["JavaScript", "Manifest V3", "Chrome Extension API"],
+    links: [
+      { label: "Store", href: "https://chromewebstore.google.com/detail/followfilter/fjlpadhpicjbnomofhhjdokfebnbbllo" },
+      { label: "GitHub", href: "https://github.com/peter-chung/FollowFilter" },
     ],
   },
 ];
@@ -90,7 +95,7 @@ export default function Projects() {
                 {project.links.map((link) => (
                   <Button
                     key={link.label}
-                    variant={link.label === "Site" ? "default" : "outline"}
+                    variant={link.label === "Site" || link.label === "Store" ? "default" : "outline"}
                     size="sm"
                     className="w-24"
                     asChild
