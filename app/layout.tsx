@@ -1,10 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Inter } from "next/font/google";
-import {
-  Lilita_One, // yes
-  Titan_One, // yes
-  Cherry_Bomb_One, // yes
-} from "next/font/google";
+import { Lilita_One } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { ThemeProvider } from "@/components/theme-provider";
@@ -21,10 +17,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-// To try a different font, change only this one line:
 const heroFont = Lilita_One({
-  // const heroFont = Titan_One({
-  // const heroFont = Cherry_Bomb_One({
   weight: "400",
   subsets: ["latin"],
   variable: "--font-brand",

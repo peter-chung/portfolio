@@ -23,7 +23,7 @@ const projects = [
   {
     title: "FyteCenter",
     description:
-      "UFC stats and win predictions, powered by a nightly data pipeline. Python and Playwright scrape every UFC fight into BigQuery, 15 dbt models and 49 data tests shape it, and a model picks winners 63.5% of the time in backtesting (vs. a 54.8% baseline).",
+      "UFC stats and win predictions, powered by a nightly data pipeline. Every UFC fight is scraped into BigQuery and shaped by 15 dbt models with 49 data tests. A prediction model picks winners 63.5% of the time in backtesting (vs. a 54.8% baseline).",
     stack: ["Python", "BigQuery", "dbt", "scikit-learn", "GitHub Actions", "React", "Supabase"],
     links: [
       { label: "Site", href: "https://fyte-center.vercel.app" },
@@ -34,7 +34,7 @@ const projects = [
   {
     title: "SwoleMate",
     description:
-      "Workout tracker with a shared public feed where users see each other's sessions. Installs on mobile as a Progressive Web App, with Supabase handling auth and real-time data.",
+      "Workout tracker with a shared public feed where users see each other's sessions. Installs on mobile as a Progressive Web App, with Supabase handling auth and real-time data. Try the demo, no sign-up needed.",
     stack: ["TypeScript", "Next.js", "React", "PostgreSQL", "Supabase"],
     links: [
       { label: "Site", href: "https://swole-mate-mu.vercel.app" },
@@ -44,7 +44,7 @@ const projects = [
   {
     title: "Watchdog",
     description:
-      "Watches specific parts of any web page, picked with CSS selectors, and emails you when they change. A scheduled Python FastAPI backend runs the checks, with Resend for delivery.",
+      "Watches specific parts of any web page, picked with CSS selectors, and emails you when they change. A scheduled Python FastAPI backend runs the checks, with Resend for delivery. Try the demo, no sign-up needed.",
     stack: ["Python", "FastAPI", "TypeScript", "Next.js", "Supabase", "Resend"],
     links: [
       { label: "Site", href: "https://watch-dog-seven.vercel.app" },
@@ -97,7 +97,7 @@ export default function Projects() {
                     key={link.label}
                     variant={link.label === "Site" || link.label === "Install" ? "default" : "outline"}
                     size="sm"
-                    className="w-24"
+                    className="px-3"
                     asChild
                   >
                     <Link

@@ -35,7 +35,7 @@ export default function Hero() {
           View Projects
         </Button>
 <Button size="lg" variant="outline" asChild>
-          <Link href="https://docs.google.com/document/d/1HY51Qdgz7-rgDAALICUOrRtB_g_zzihByN_faE8zSqU/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+          <Link href="https://docs.google.com/document/d/1HY51Qdgz7-rgDAALICUOrRtB_g_zzihByN_faE8zSqU/preview" target="_blank" rel="noopener noreferrer">
             Resume
           </Link>
         </Button>

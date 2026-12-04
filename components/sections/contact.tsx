@@ -7,7 +7,7 @@ import { LucideIcon } from "lucide-react";
 const contacts: { label: string; href: string; icon: IconType | LucideIcon }[] =
   [
     { label: "Email", href: "mailto:pchung.dev@gmail.com", icon: Mail },
-    { label: "Resume", href: "https://docs.google.com/document/d/1HY51Qdgz7-rgDAALICUOrRtB_g_zzihByN_faE8zSqU/edit?usp=sharing", icon: FileText },
+    { label: "Resume", href: "https://docs.google.com/document/d/1HY51Qdgz7-rgDAALICUOrRtB_g_zzihByN_faE8zSqU/preview", icon: FileText },
     { label: "GitHub", href: "https://github.com/peter-chung", icon: FaGithub },
     {
       label: "LinkedIn",
@@ -26,7 +26,7 @@ export default function Contact() {
         <span className="text-primary">Contact</span>
       </h2>
       <p className="text-muted-foreground mb-8">
-        Open to new opportunities. Feel free to reach out.
+        Based in Phoenix, AZ and open to relocation. Feel free to reach out.
       </p>
       <ul className="grid grid-cols-2 gap-x-10 gap-y-3 w-fit">
         {contacts.map((contact) => (
