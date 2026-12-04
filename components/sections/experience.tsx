@@ -22,7 +22,7 @@ const work: {
     location: "Tempe, AZ",
     period: "Jun 2017 – Sep 2018",
     summary:
-      "Tested SDLC, change management and access controls for SOX and SOC audits, and validated the accuracy of system-generated data.",
+      "Tested IT controls over software changes, user access and system data for SOX and SOC audits, and presented findings to clients.",
   },
   {
     title: "IT Risk Consultant Intern (IT Audit)",
