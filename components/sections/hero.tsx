@@ -27,7 +27,9 @@ export default function Hero() {
       <p className="text-sm text-muted-foreground max-w-xl leading-relaxed mb-8">
         Developer with a background in IT audit at KPMG and hands-on full-stack
         and data projects. I build web apps and data pipelines in JavaScript and
-        Python, and bring an auditor&apos;s eye for data quality and process.
+        Python, and bring an auditor&apos;s attention to detail, from validating
+        that data is complete and accurate to testing how code changes are
+        approved and deployed.
         Currently open to new opportunities.
       </p>
       <div className="flex flex-wrap gap-3">
