@@ -22,7 +22,7 @@ const work: {
     location: "Tempe, AZ",
     period: "Jun 2017 – Sep 2018",
     summary:
-      "Tested IT controls over software changes, user access and system data for SOX and SOC audits, and presented findings to clients.",
+      "Mapped how business processes and data flow between systems, tested change management, user access and segregation of duties controls for SOX and SOC audits, and presented findings to clients.",
   },
   {
     title: "IT Risk Consultant Intern (IT Audit)",
