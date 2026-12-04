@@ -34,7 +34,7 @@ const projects = [
   {
     title: "SwoleMate",
     description:
-      "Workout tracker with a shared public feed where users see each other's sessions. Installs on mobile as a Progressive Web App, with Supabase handling auth and real-time data. Try the demo, no sign-up needed.",
+      "Workout tracker with a public feed where users share their workouts. Installs on mobile as a Progressive Web App, with Supabase handling auth and real-time data. Try the demo, no sign-up needed.",
     stack: ["TypeScript", "Next.js", "React", "PostgreSQL", "Supabase"],
     links: [
       { label: "Site", href: "https://swole-mate-mu.vercel.app" },
