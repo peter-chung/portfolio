@@ -44,7 +44,7 @@ const projects = [
   {
     title: "Watchdog",
     description:
-      "Watches specific parts of any web page, picked with CSS selectors, and emails you when they change. A scheduled Python FastAPI backend runs the checks, with Resend for delivery. Try the demo, no sign-up needed.",
+      "Monitors specific parts of any web page, picked with CSS selectors, and emails you when they change. A scheduled Python FastAPI backend runs the checks and sends alerts through Resend. Try the demo, no sign-up needed.",
     stack: ["Python", "FastAPI", "TypeScript", "Next.js", "Supabase", "Resend"],
     links: [
       { label: "Site", href: "https://watch-dog-seven.vercel.app" },
