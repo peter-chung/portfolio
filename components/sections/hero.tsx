@@ -22,21 +22,22 @@ export default function Hero() {
         Peter <span className="text-primary">Chung</span>
       </h1>
       <p className="text-2xl sm:text-4xl tracking-widest uppercase mb-6 font-(family-name:--font-brand)">
-        Software <span className="text-primary">Engineer</span>
+        Software &amp; Data <span className="text-primary">Engineer</span>
       </p>
       <p className="text-sm text-muted-foreground max-w-xl leading-relaxed mb-8">
-        I build full-stack web applications and enjoy solving real-world problems
-        through code. My background spans IT auditing at KPMG and business
-        operations. I aim to build software that is simple, reliable, and leaves
-        a lasting impression on the people using it. Currently open to new
-        opportunities.
+        Developer with a background in IT audit at KPMG and hands-on full-stack
+        and data projects. I build web apps and data pipelines in JavaScript and
+        Python, and bring an auditor&apos;s attention to detail, from validating
+        that data is complete and accurate to testing how code changes are
+        approved and deployed.
+        Currently open to new opportunities.
       </p>
       <div className="flex flex-wrap gap-3">
         <Button size="lg" onClick={() => navigateTo("projects")}>
           View Projects
         </Button>
 <Button size="lg" variant="outline" asChild>
-          <Link href="https://drive.google.com/file/d/14EYO-wzq2DGu6suK5HxOnSH_0Zumbdj3/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+          <Link href="https://docs.google.com/document/d/1HY51Qdgz7-rgDAALICUOrRtB_g_zzihByN_faE8zSqU/preview" target="_blank" rel="noopener noreferrer">
             Resume
           </Link>
         </Button>
