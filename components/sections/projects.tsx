@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ExternalLink } from "lucide-react";
+import { ChartColumn, ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 import {
   Card,
@@ -17,18 +17,20 @@ const linkIcons: Record<string, React.ReactNode> = {
   GitHub: <FaGithub className="size-3" />,
   Frontend: <FaGithub className="size-3" />,
   Pipeline: <FaGithub className="size-3" />,
+  Dashboard: <ChartColumn className="size-3" />,
 };
 
 const projects = [
   {
     title: "FyteCenter",
     description:
-      "UFC stats and win predictions, powered by a nightly data pipeline. Every UFC fight is scraped into BigQuery and shaped by 15 dbt models with 49 data tests. A prediction model picks winners 63.5% of the time in backtesting (vs. a 54.8% baseline).",
-    stack: ["Python", "BigQuery", "dbt", "scikit-learn", "GitHub Actions", "React", "Supabase"],
+      "UFC stats and win predictions, powered by a nightly data pipeline. Every UFC fight is scraped into BigQuery and shaped by 15 dbt models with 49 data tests. A prediction model picks winners 63.5% of the time in backtesting (vs. a 54.8% baseline). The same data feeds a Tableau Public dashboard that refreshes daily.",
+    stack: ["Python", "BigQuery", "dbt", "scikit-learn", "GitHub Actions", "React", "Supabase", "Tableau"],
     links: [
       { label: "Site", href: "https://fyte-center.vercel.app" },
       { label: "Frontend", href: "https://github.com/peter-chung/fyte-center" },
       { label: "Pipeline", href: "https://github.com/peter-chung/ufc-data-pipeline" },
+      { label: "Dashboard", href: "https://public.tableau.com/app/profile/peter.chung3936/viz/UFCExplorer/UFCExplorer" },
     ],
   },
   {
