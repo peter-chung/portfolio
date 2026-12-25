@@ -24,7 +24,7 @@ const projects = [
   {
     title: "FyteCenter",
     description:
-      "UFC stats and win predictions, powered by a nightly data pipeline. Every UFC fight is scraped into BigQuery and shaped by 15 dbt models with 49 data tests. A prediction model picks winners 63.5% of the time in backtesting (vs. a 54.8% baseline). The same data feeds a Tableau Public dashboard that refreshes daily.",
+      "UFC stats and win predictions, powered by a nightly data pipeline. Every UFC fight is scraped into BigQuery and shaped by 17 dbt models with 60+ data tests. A prediction model picks winners 63.5% of the time in backtesting (vs. a 54.8% baseline). The same data feeds a Tableau Public dashboard that refreshes daily.",
     stack: ["Python", "BigQuery", "dbt", "scikit-learn", "GitHub Actions", "React", "Supabase", "Tableau"],
     links: [
       { label: "Site", href: "https://fyte-center.vercel.app" },
