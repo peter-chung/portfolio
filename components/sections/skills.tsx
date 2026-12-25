@@ -22,7 +22,7 @@ const skills: { category: string; icon: LucideIcon; items: string[] }[] = [
   {
     category: "Data",
     icon: Database,
-    items: ["BigQuery", "dbt", "PostgreSQL", "Supabase", "pandas", "scikit-learn"],
+    items: ["BigQuery", "dbt", "PostgreSQL", "Tableau", "Supabase", "pandas", "scikit-learn"],
   },
   {
     category: "Testing & Tools",
